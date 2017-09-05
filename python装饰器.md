@@ -2,8 +2,6 @@
 ##所有的函数可以方便的加上一段和该类函数有关但不用每次都添加的方法
 
 ``
-
-
 def test(level):
     def log(func):
         def wrapper(*args):
